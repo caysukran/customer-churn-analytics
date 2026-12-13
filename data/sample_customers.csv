@@ -1,0 +1,9 @@
+customer_id,account_name,recency_days,tx_frequency_12m,annual_spend_try,support_tickets_90d,usage_drop_pct
+CUST-1001,Anadolu Lojistik A.Ş.,8,24,285000,1,4.0
+CUST-1002,Toros Gıda Dağıtım,74,14,192000,5,38.5
+CUST-1003,Kuzey Perakende Grubu,15,19,210000,0,2.1
+CUST-1004,Akdeniz Medikal Sistemler,96,6,164000,6,52.0
+CUST-1005,Ege Tekstil Sanayi,29,12,118000,2,11.4
+CUST-1006,Merkez Yapı Market,112,4,89000,4,61.0
+CUST-1007,Boğaziçi Teknoloji,5,31,340000,1,0.0
+CUST-1008,Çukurova Tarım Makine,68,11,148000,4,34.2
