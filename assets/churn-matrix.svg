@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" role="img" aria-label="RFM &amp; Churn Risk Executive Summary">
+  <style>
+    .t { font: 700 15px 'Segoe UI', sans-serif; fill: #F8FAFC; }
+    .s { font: 500 11.5px 'Segoe UI', sans-serif; fill: #94A3B8; }
+    .b { font: 700 12px 'Segoe UI', sans-serif; fill: #E2E8F0; }
+  </style>
+  <rect width="820" height="260" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <text x="26" y="34" class="t">📉 RFM Segment Distribution &amp; Proactive Retention ROI</text>
+  <text x="26" y="53" class="s">Star-Schema SQL Aggregation + Calibrated Logistic Churn Scoring</text>
+
+  <!-- Segment Bars -->
+  <g transform="translate(26, 82)">
+    <text x="0" y="14" class="b">Champions (Low Churn &lt; 8%)</text>
+    <rect x="250" y="2" width="360" height="16" rx="8" fill="#1E293B"/>
+    <rect x="250" y="2" width="310" height="16" rx="8" fill="#34D399"/>
+    <text x="625" y="15" class="s" style="fill:#34D399; font-weight:700;">₺625K ARR</text>
+  </g>
+
+  <g transform="translate(26, 122)">
+    <text x="0" y="14" class="b">Core Healthy (Churn 10%–30%)</text>
+    <rect x="250" y="2" width="360" height="16" rx="8" fill="#1E293B"/>
+    <rect x="250" y="2" width="215" height="16" rx="8" fill="#38BDF8"/>
+    <text x="625" y="15" class="s" style="fill:#38BDF8; font-weight:700;">₺328K ARR</text>
+  </g>
+
+  <g transform="translate(26, 162)">
+    <text x="0" y="14" class="b">High-Value At Risk (Urgent CRM)</text>
+    <rect x="250" y="2" width="360" height="16" rx="8" fill="#1E293B"/>
+    <rect x="250" y="2" width="265" height="16" rx="8" fill="#F59E0B"/>
+    <text x="625" y="15" class="s" style="fill:#F59E0B; font-weight:700;">₺504K ARR</text>
+  </g>
+
+  <g transform="translate(26, 202)">
+    <text x="0" y="14" class="b">Critical Churn Alert (&gt; 75% Risk)</text>
+    <rect x="250" y="2" width="360" height="16" rx="8" fill="#1E293B"/>
+    <rect x="250" y="2" width="95" height="16" rx="8" fill="#F87171"/>
+    <text x="625" y="15" class="s" style="fill:#F87171; font-weight:700;">₺89K ARR</text>
+  </g>
+</svg>
